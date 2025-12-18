@@ -1,0 +1,2725 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_CLAS" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <VSEOCLASS>
+    <CLSNAME>ZCL_CA_GRID_TOOL</CLSNAME>
+    <LANGU>3</LANGU>
+    <DESCRIPT> [CA] Dev. utility Class</DESCRIPT>
+    <STATE>1</STATE>
+    <CLSCCINCL>X</CLSCCINCL>
+    <FIXPT>X</FIXPT>
+    <UNICODE>X</UNICODE>
+    <MSG_ID>ZCCA01</MSG_ID>
+    <WITH_UNIT_TESTS>X</WITH_UNIT_TESTS>
+   </VSEOCLASS>
+   <TPOOL>
+    <item>
+     <ID>I</ID>
+     <KEY>001</KEY>
+     <ENTRY>Change -&gt;Display mode toggle</ENTRY>
+     <LENGTH>56</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>002</KEY>
+     <ENTRY>Change mode</ENTRY>
+     <LENGTH>21</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>003</KEY>
+     <ENTRY>Display mode</ENTRY>
+     <LENGTH>22</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>004</KEY>
+     <ENTRY>Declare &apos;Include type &amp;=&gt;TS_CA_STR&apos; in the CT_DATA.</ENTRY>
+     <LENGTH>130</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>005</KEY>
+     <ENTRY>File path is too long. Please indicate another short file path.</ENTRY>
+     <LENGTH>126</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>006</KEY>
+     <ENTRY>file transfer failed.</ENTRY>
+     <LENGTH>42</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>007</KEY>
+     <ENTRY>Invalid File path or Filename.</ENTRY>
+     <LENGTH>60</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>008</KEY>
+     <ENTRY>Not exists fieldcatalog.</ENTRY>
+     <LENGTH>48</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>009</KEY>
+     <ENTRY>Select the line.</ENTRY>
+     <LENGTH>26</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>010</KEY>
+     <ENTRY>Refresh</ENTRY>
+     <LENGTH>17</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>011</KEY>
+     <ENTRY>Select All</ENTRY>
+     <LENGTH>20</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>012</KEY>
+     <ENTRY>Dselect All</ENTRY>
+     <LENGTH>21</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>013</KEY>
+     <ENTRY>Insert Row</ENTRY>
+     <LENGTH>20</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>014</KEY>
+     <ENTRY>Insert Multi Rows</ENTRY>
+     <LENGTH>27</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>015</KEY>
+     <ENTRY>Delete Row</ENTRY>
+     <LENGTH>20</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>016</KEY>
+     <ENTRY>Undo Delete Row</ENTRY>
+     <LENGTH>25</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>017</KEY>
+     <ENTRY>Upload</ENTRY>
+     <LENGTH>16</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>018</KEY>
+     <ENTRY>Download</ENTRY>
+     <LENGTH>18</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>019</KEY>
+     <ENTRY>&amp; lines Upload Complete.</ENTRY>
+     <LENGTH>46</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>020</KEY>
+     <ENTRY>Error occurred. double-click the status icon to check.</ENTRY>
+     <LENGTH>108</LENGTH>
+    </item>
+   </TPOOL>
+   <I18N_TPOOL>
+    <item>
+     <LANGUAGE>E</LANGUAGE>
+     <TEXTPOOL>
+      <item>
+       <ID>I</ID>
+       <KEY>001</KEY>
+       <ENTRY>Change -&gt;Display mode toggle</ENTRY>
+       <LENGTH>56</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>002</KEY>
+       <ENTRY>Change mode</ENTRY>
+       <LENGTH>21</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>003</KEY>
+       <ENTRY>Display mode</ENTRY>
+       <LENGTH>22</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>004</KEY>
+       <ENTRY>Declare &apos;Include type &amp;=&gt;TS_CA_STR&apos; in the CT_DATA.</ENTRY>
+       <LENGTH>130</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>005</KEY>
+       <ENTRY>File path is too long. Please indicate another short file path.</ENTRY>
+       <LENGTH>126</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>006</KEY>
+       <ENTRY>file transfer failed.</ENTRY>
+       <LENGTH>42</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>007</KEY>
+       <ENTRY>Invalid File path or Filename.</ENTRY>
+       <LENGTH>60</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>008</KEY>
+       <ENTRY>Not exists fieldcatalog.</ENTRY>
+       <LENGTH>48</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>009</KEY>
+       <ENTRY>Select the line.</ENTRY>
+       <LENGTH>26</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>010</KEY>
+       <ENTRY>Refresh</ENTRY>
+       <LENGTH>17</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>011</KEY>
+       <ENTRY>Select All</ENTRY>
+       <LENGTH>20</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>012</KEY>
+       <ENTRY>Dselect All</ENTRY>
+       <LENGTH>21</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>013</KEY>
+       <ENTRY>Insert Row</ENTRY>
+       <LENGTH>20</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>014</KEY>
+       <ENTRY>Insert Multi Rows</ENTRY>
+       <LENGTH>27</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>015</KEY>
+       <ENTRY>Delete Row</ENTRY>
+       <LENGTH>20</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>016</KEY>
+       <ENTRY>Undo Delete Row</ENTRY>
+       <LENGTH>25</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>017</KEY>
+       <ENTRY>Upload</ENTRY>
+       <LENGTH>16</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>018</KEY>
+       <ENTRY>Download</ENTRY>
+       <LENGTH>18</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>019</KEY>
+       <ENTRY>&amp; lines Upload Complete.</ENTRY>
+       <LENGTH>46</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>020</KEY>
+       <ENTRY>Error occurred. double-click the status icon to check.</ENTRY>
+       <LENGTH>108</LENGTH>
+      </item>
+     </TEXTPOOL>
+    </item>
+   </I18N_TPOOL>
+   <DESCRIPTIONS>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_CELLC</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>필드 이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_CELLC</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Field Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_CELLS</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>필드 이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_CELLS</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Field Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ERR_FLG</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>필드 이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ERR_FLG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Field Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_CHANGE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_CHANGE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_CHANGE_TOGGLE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_CHANGE_TOGGLE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_DELETE_ROW</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_DELETE_ROW</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_DESELECT_ALL</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_DESELECT_ALL</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_DISPLAY</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_DISPLAY</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_DOWNLOAD</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_DOWNLOAD</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_INSERT_ROW</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_INSERT_ROW</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_MOVE_DOWN</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_MOVE_DOWN</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_MOVE_UP</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_MOVE_UP</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_MULTI_INSERT</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_MULTI_INSERT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_REFRESH</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_REFRESH</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_SELECT_ALL</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_SELECT_ALL</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_UNDO</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_UNDO</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_UPLOAD</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_F_UPLOAD</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function code</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_CHG_LINE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>아이콘이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_CHG_LINE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Icon Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_DELETED</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>아이콘이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_DELETED</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Icon Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_DEL_FLAG</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>아이콘이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_DEL_FLAG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Icon Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_ERROR</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>아이콘이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_ERROR</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Icon Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_ERROR_MULTI</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>아이콘이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_ERROR_MULTI</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Icon Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_NEW_LINE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>아이콘이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_NEW_LINE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Icon Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_NORMAL</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>아이콘이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_NORMAL</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Icon Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_SAVED</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>아이콘이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_SAVED</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Icon Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_UNDO</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>아이콘이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_UNDO</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Icon Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_UPLOAD</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>아이콘이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_ICON_UPLOAD</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Icon Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_RETURN</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>필드 이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_RETURN</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Field Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_STATUS</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>필드 이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_STATUS</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Field Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_STAT_FLG</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>필드 이름</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_STAT_FLG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Field Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_STYLE_HOTSPOT_NO_ULINE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>16진법 필드 4 문자</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AC_STYLE_HOTSPOT_NO_ULINE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Hexadecimal field 4 characters</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ARF_CON_BODY</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Abstract Container for GUI Controls</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ARF_CON_BODY</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Abstract Container for GUI Controls</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ARF_CON_HEAD</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Abstract Container for GUI Controls</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ARF_CON_HEAD</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Abstract Container for GUI Controls</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ARF_CON_MAIN</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Docking Control Container</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ARF_CON_MAIN</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Docking Control Container</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ARF_DOCU</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Dynamic Documents: Document</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ARF_DOCU</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Dynamic Documents: Document</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ARF_HTML</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>HTML Control Proxy Class</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ARF_HTML</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>HTML Control Proxy Class</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ASSIGNING_INLINE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT> Inline assigning filed-symbol for structure</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ASSIGNING_INLINE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Inline assigning filed-symbol for structure</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ASSIGN_TIMESTAMP</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT> Assign time stamp values</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ASSIGN_TIMESTAMP</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Assign time stamp values</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AS_LAYO</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>ALV 제어: 레이아웃구조</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AS_LAYO</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ALV Control: Layout Structure</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AS_VARIANT</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>레이아웃 (외부사용)</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AS_VARIANT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Layout (External Use)</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AT_FCAT</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>리스트뷰어 제어에 대한 필드 카타로그</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AT_FCAT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Field Catalog for List Viewer Control</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AT_FILTER</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>ALV 제어: 필터조건 테이블</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AT_FILTER</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ALV Control: Filter Condition Table</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AT_QINFO</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>예외 빠른 정보 테이블</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AT_QINFO</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Exception Quick Info Table</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AT_SORT</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>ALV 제어: 정렬 기준 테이블</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AT_SORT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ALV Control: Sort Criteria Table</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AT_TOOLBAR_EXCLUD</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function Code Table</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AT_TOOLBAR_EXCLUD</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function Code Table</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AV_CHANGED</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>길이 1의 문자 필드</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AV_CHANGED</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Character field of length 1</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AV_ERROR</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>길이 1의 문자 필드</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AV_ERROR</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Character field of length 1</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>BAPI_MESSAGE_SHOW</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Show pop-up message</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>BAPI_MESSAGE_SHOW</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Show pop-up message</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CALC_DATE_IN_INTERVAL</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Calc. Date interval</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CALC_DATE_IN_INTERVAL</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Calc. Date interval</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CALL_MAINTENANCE_VIEW</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Call maintenance view</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CALL_MAINTENANCE_VIEW</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Call maintenance view</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CHECK_DATE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Check Date type value</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CHECK_DATE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Check Date type value</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>COMMAND_DELETE_ROW</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[Default User-command]delete row event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>COMMAND_DELETE_ROW</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[Default User-command]delete row event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>COMMAND_INSERT_ROW</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[Default User-command]insert row event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>COMMAND_INSERT_ROW</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[Default User-command]insert row event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>COMMAND_MOVE_LINES</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[Default User-command]row moving event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>COMMAND_MOVE_LINES</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[Default User-command]row moving event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>COMMAND_REFRESH</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[Default User-command]refresh table event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>COMMAND_REFRESH</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[Default User-command]refresh table event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>COMMAND_SELECT_ROW</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[Default User-command]select all or deselect all event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>COMMAND_SELECT_ROW</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[Default User-command]select all or deselect all event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>COMMAND_UNDO</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[Default User-command]recovery deleted line event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>COMMAND_UNDO</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[Default User-command]recovery deleted line event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CONSTRUCTOR</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>CONSTRUCTOR</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CONSTRUCTOR</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>CONSTRUCTOR</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CONV_CUR_AMT_TO_EXTR</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Conversion Interanl to External with Currency</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CONV_CUR_AMT_TO_EXTR</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Conversion Interanl to External with Currency</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CONV_EXT_AMT_TO_CURR</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Conversion External to Internal with Currency</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CONV_EXT_AMT_TO_CURR</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Conversion External to Internal with Currency</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CREATE_DYNAMIC_TABLE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Create Dynamic Table type obejct</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CREATE_DYNAMIC_TABLE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Create Dynamic Table type obejct</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CREATE_TABLE_USE_DDIC</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Create Table type obejct</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CREATE_TABLE_USE_DDIC</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Create Table type obejct</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>DATA_CHANGED_PROCESS</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>For data changed event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>DATA_CHANGED_PROCESS</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>For data changed event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>DETERMINE_DECIMALS</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Decimal place count</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>DETERMINE_DECIMALS</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Decimal place count</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>DYNAMIC_SQL</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT> [NO USE]</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>DYNAMIC_SQL</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[NO USE]</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_ALV_BUTTON_CLICK</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Button Click</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_ALV_BUTTON_CLICK</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Button Click</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_DATA_CHANGED</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Data was changed</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_DATA_CHANGED</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Data was changed</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_DATA_CHANGED_FINISHED</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Data in the Output Table was Updated</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_DATA_CHANGED_FINISHED</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Data in the Output Table was Updated</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_DOUBLE_CLICK</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>DoubleClick</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_DOUBLE_CLICK</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>DoubleClick</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_DROP_EXTERNAL_FILES</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>TBD</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_DROP_EXTERNAL_FILES</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>TBD</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_HOTSPOT_CLICK</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Hotspot was Selected</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_HOTSPOT_CLICK</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Hotspot was Selected</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_ONF1</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>On Help Request</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_ONF1</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>On Help Request</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_ONF4</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>On Value Request</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_ONF4</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>On Value Request</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_ON_DOUBLE_CLICK</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Button Click</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_ON_DOUBLE_CLICK</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Button Click</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_ON_SAPEVENT</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Event for html header</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_ON_SAPEVENT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Event for html header</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_SUBTOTAL_TEXT</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Edit Subtotals Text</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_SUBTOTAL_TEXT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Edit Subtotals Text</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_TOOLBAR</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Toolbar</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_TOOLBAR</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Toolbar</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_TOP_OF_PAGE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Top of page</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_TOP_OF_PAGE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Top of page</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_USER_COMMAND</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>User Command</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EVT_USER_COMMAND</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>User Command</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EXPORT_WEB_OBJECT</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Export web repository object</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>EXPORT_WEB_OBJECT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Export web repository object</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>F4_HELP</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Popup Search Help</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>F4_HELP</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Popup Search Help</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>F4_HELP_USE_CHKTAB</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Popup Search Help use check table</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>F4_HELP_USE_CHKTAB</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Popup Search Help use check table</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>F4_HELP_USE_DDIC</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Popup Search Help use search help object</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>F4_HELP_USE_DDIC</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Popup Search Help use search help object</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>F4_HELP_USE_TABLE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>미완성</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>F4_HELP_USE_TABLE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Incomplete</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FILE_OPEN_DIALOG</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>File open dialog</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FILE_OPEN_DIALOG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>File open dialog</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FILE_SAVE_DIALOG</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>File save dialog</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FILE_SAVE_DIALOG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>File save dialog</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_DOMAIN_VALUE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Get domain value</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_DOMAIN_VALUE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Get domain value</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_MAX_VALUE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Get max value of imported parameter</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_MAX_VALUE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Get max value of imported parameter</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_MESSAGE_FROM_CLASS</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Get message of message class</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_MESSAGE_FROM_CLASS</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Get message of message class</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_PERIOD_RANGETAB</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Make Range table for date period</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_PERIOD_RANGETAB</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Make Range table for date period</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_SCREEN_PARM_INFO</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[General]Get program screen parameter</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_SCREEN_PARM_INFO</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[General]Get program screen parameter</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_SCRTEXT_M</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Get Screen Text</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_SCRTEXT_M</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Get Screen Text</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_SYSTEM_CALLSTACK</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Get system call stack list</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_SYSTEM_CALLSTACK</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Get system call stack list</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>KEEP_CORRESPONDING</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Move corresponding keeping exists source values(사용x)</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>KEEP_CORRESPONDING</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Move corresponding keeping exists source values(사용x)</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>MULTI_LOCK</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>NO USE]</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>MULTI_LOCK</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>NO USE]</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_COMMAND_DELETE_ROW</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]add-on sub logic of delete row</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_COMMAND_DELETE_ROW</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]add-on sub logic of delete row</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_COMMAND_INSERT_ROW</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]add-on sub logic of insert row</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_COMMAND_INSERT_ROW</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]add-on sub logic of insert row</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_COMMAND_UNDO_ROW</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]add-on sub logic of recovery row</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_COMMAND_UNDO_ROW</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]add-on sub logic of recovery row</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_ALV_BUTTON_CLICK</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Button Click</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_ALV_BUTTON_CLICK</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Button Click</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Data was changed</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Data was changed</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_BY_CELL</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Data was changed by Cells</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_BY_CELL</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Data was changed by Cells</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_FINISHED</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Data in the Output Table was Updated</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_FINISHED</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Data in the Output Table was Updated</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_DOUBLE_CLICK</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]DoubleClick</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_DOUBLE_CLICK</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]DoubleClick</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_HOTSPOT_CLICK</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Hotspot was Selected</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_HOTSPOT_CLICK</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Hotspot was Selected</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_ONF1</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]On Help Request</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_ONF1</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]On Help Request</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]On Value Request</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]On Value Request</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_SUBTOTAL_TEXT</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Edit Subtotals Text</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_SUBTOTAL_TEXT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Edit Subtotals Text</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_TOOLBAR</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Toolbar</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_TOOLBAR</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Toolbar</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_USER_COMMAND</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]User Command</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EVT_USER_COMMAND</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]User Command</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EXCLUDE_STD_TOOLBAR</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]excluding standard toolbar (optional)</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_EXCLUDE_STD_TOOLBAR</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]excluding standard toolbar (optional)</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SAPEVENT</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Event for html header</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SAPEVENT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Event for html header</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_DATA_TABLE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Set Data table(Caution!!)</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_DATA_TABLE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Set Data table(Caution!!)</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_DROP_DOWN</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Set Dropdown list</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_DROP_DOWN</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Set Dropdown list</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_F4_FIELDS</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Set Search help target fields</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_F4_FIELDS</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Set Search help target fields</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_FCAT</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Set fieldcatalog</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_FCAT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Set fieldcatalog</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_HEADER_ITEM</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Set Top of page item</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_HEADER_ITEM</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Set Top of page item</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_LAYOUT</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Set Layout</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_LAYOUT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Set Layout</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_LINE_STYLE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Useable style set by line</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_LINE_STYLE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Useable style set by line</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_SORT</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Set ALV sort def</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_SORT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Set ALV sort def</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_VARIANT</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[OverRiding]Set Variant (optional)</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>ON_SET_VARIANT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[OverRiding]Set Variant (optional)</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>OPTIMIZE_COL_WIDTH</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[General]Optimizing columns to values</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>OPTIMIZE_COL_WIDTH</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[General]Optimizing columns to values</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>POPUP_ALV_GRID</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>함수없음</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>POPUP_ALV_GRID</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>No function</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>POPUP_ALV_TREE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Popup Common ALV Tree window</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>POPUP_ALV_TREE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Popup Common ALV Tree window</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>POPUP_SALV_DISPLAY</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Popup SALV window</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>POPUP_SALV_DISPLAY</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Popup SALV window</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>POPUP_TEXT_BOX</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Popup Text box window</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>POPUP_TEXT_BOX</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Popup Text box window</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>POPUP_TO_CONFIRM</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Popup to confirm window</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>POPUP_TO_CONFIRM</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Popup to confirm window</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>PROCESS_LOCK</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Lock object</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>PROCESS_LOCK</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Lock object</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>READ_SCREEN_VALUE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Read screen parameter value</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>READ_SCREEN_VALUE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Read screen parameter value</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>REFRESH_DISPLAY_WITH_ATTR</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[General]Refresh table display with cell style</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>REFRESH_DISPLAY_WITH_ATTR</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[General]Refresh table display with cell style</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>REPLACE_MSG</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Replace &amp; to message</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>REPLACE_MSG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Replace &amp; to message</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>REQUIRED_CHECK_STRUC</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>(미완) Required Field Check in Structure</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>REQUIRED_CHECK_STRUC</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>(미완) Required Field Check in Structure</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>REQUIRED_CHECK_TABLE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>(미완) Required Field Check in Table</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>REQUIRED_CHECK_TABLE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>(미완) Required Field Check in Table</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SEND_EMAIL</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Send E-mail use SMTP</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SEND_EMAIL</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Send E-mail use SMTP</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_DISPLAY</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>■■■Set display■■■</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_DISPLAY</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>■■■Set display■■■</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_EVENT_HANDLER</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Set Event handler</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_EVENT_HANDLER</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Set Event handler</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_FIELDCAT</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[General]Set Table fieldcatalog</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_FIELDCAT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[General]Set Table fieldcatalog</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_HEADER_DISPLAY</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[General]Set ALV header(top of page)</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_HEADER_DISPLAY</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[General]Set ALV header(top of page)</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_HTML_CONTENTS</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Set header html contents</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_HTML_CONTENTS</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Set header html contents</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_ICON</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[General]Set Common Icon by line status</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_ICON</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[General]Set Common Icon by line status</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_LINE_STYLE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Set style for line</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_LINE_STYLE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Set style for line</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_MAIN_CONTAINER</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Set alv grid container</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_MAIN_CONTAINER</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Set alv grid container</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_MULTI_MESSAGE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[General]Add multi message in status icon</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_MULTI_MESSAGE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[General]Add multi message in status icon</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_PORTING_DATA</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Default porting imported data for Common ALV</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_PORTING_DATA</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Default porting imported data for Common ALV</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_SCREEN_SELECT_OPTIONS</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Set select option parameter</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_SCREEN_SELECT_OPTIONS</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Set select option parameter</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_TOOLBAR_BUTTON</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Add ALV toolbar button</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_TOOLBAR_BUTTON</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Add ALV toolbar button</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SHOW_MULTI_MESSAGE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Popup message window</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SHOW_MULTI_MESSAGE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Popup message window</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SHOW_PROGRESS_PERCENTAGE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Set progress message bar</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SHOW_PROGRESS_PERCENTAGE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Set progress message bar</DESCRIPT>
+    </SEOCOMPOTX>
+   </DESCRIPTIONS>
+   <DESCRIPTIONS_SUB>
+    <SEOSUBCOTX>
+     <CMPNAME>DATA_CHANGED_PROCESS</CMPNAME>
+     <SCONAME>CRF_DATA_CHANGED</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Message Log for Data Entry</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>DATA_CHANGED_PROCESS</CMPNAME>
+     <SCONAME>CRF_DATA_CHANGED</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Message Log for Data Entry</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>EVT_ALV_BUTTON_CLICK</CMPNAME>
+     <SCONAME>ES_COL_ID</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Column ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>EVT_ALV_BUTTON_CLICK</CMPNAME>
+     <SCONAME>ES_COL_ID</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Column ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>EVT_ALV_BUTTON_CLICK</CMPNAME>
+     <SCONAME>ES_ROW_NO</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Numeric Row ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>EVT_ALV_BUTTON_CLICK</CMPNAME>
+     <SCONAME>ES_ROW_NO</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Numeric Row ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_CHANGED_STATUS</CMPNAME>
+     <SCONAME>RV_CHANGED</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>길이 1의 문자 필드</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_CHANGED_STATUS</CMPNAME>
+     <SCONAME>RV_CHANGED</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Character field of length 1</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_GRID</CMPNAME>
+     <SCONAME>RRF_GRID</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>ALV List Viewer</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_GRID</CMPNAME>
+     <SCONAME>RRF_GRID</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ALV List Viewer</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ALV_BUTTON_CLICK</CMPNAME>
+     <SCONAME>ES_COL_ID</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Column ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ALV_BUTTON_CLICK</CMPNAME>
+     <SCONAME>ES_COL_ID</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Column ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ALV_BUTTON_CLICK</CMPNAME>
+     <SCONAME>ES_ROW_NO</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Numeric Row ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ALV_BUTTON_CLICK</CMPNAME>
+     <SCONAME>ES_ROW_NO</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Numeric Row ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED</CMPNAME>
+     <SCONAME>ER_DATA_CHANGED</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Data Change Object</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED</CMPNAME>
+     <SCONAME>ER_DATA_CHANGED</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Data Change Object</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED</CMPNAME>
+     <SCONAME>E_ONF4</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Event Called in F4</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED</CMPNAME>
+     <SCONAME>E_ONF4</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Event Called in F4</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED</CMPNAME>
+     <SCONAME>E_ONF4_AFTER</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Event Called in F4 After F4 Processing</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED</CMPNAME>
+     <SCONAME>E_ONF4_AFTER</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Event Called in F4 After F4 Processing</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED</CMPNAME>
+     <SCONAME>E_ONF4_BEFORE</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Event Called in F4 Before F4 Processing</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED</CMPNAME>
+     <SCONAME>E_ONF4_BEFORE</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Event Called in F4 Before F4 Processing</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED</CMPNAME>
+     <SCONAME>E_UCOMM</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Screens, function code triggered by PAI</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED</CMPNAME>
+     <SCONAME>E_UCOMM</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Screens, function code triggered by PAI</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_BY_CELL</CMPNAME>
+     <SCONAME>ER_DATA_CHANGED</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Message Log for Data Entry</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_BY_CELL</CMPNAME>
+     <SCONAME>ER_DATA_CHANGED</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Message Log for Data Entry</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_BY_CELL</CMPNAME>
+     <SCONAME>E_S_MODI</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>ALV 제어: 어플리케이션에 대해 수정된 셀</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_BY_CELL</CMPNAME>
+     <SCONAME>E_S_MODI</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ALV 제어: 어플리케이션에 대해 수정된 셀</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_BY_CELL</CMPNAME>
+     <SCONAME>I_ERR_FLG</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Character Field of Length 1</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_BY_CELL</CMPNAME>
+     <SCONAME>I_ERR_FLG</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Character Field of Length 1</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_BY_CELL</CMPNAME>
+     <SCONAME>I_ERR_MSG</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Message Text</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_BY_CELL</CMPNAME>
+     <SCONAME>I_ERR_MSG</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Message Text</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_FINISHED</CMPNAME>
+     <SCONAME>ET_GOOD_CELLS</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>ALV Control: Table of Modified Cells for the Application</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_FINISHED</CMPNAME>
+     <SCONAME>ET_GOOD_CELLS</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ALV Control: Table of Modified Cells for the Application</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_FINISHED</CMPNAME>
+     <SCONAME>E_MODIFIED</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Modified</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DATA_CHANGED_FINISHED</CMPNAME>
+     <SCONAME>E_MODIFIED</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Modified</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DOUBLE_CLICK</CMPNAME>
+     <SCONAME>ES_ROW_NO</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Numeric Row ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DOUBLE_CLICK</CMPNAME>
+     <SCONAME>ES_ROW_NO</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Numeric Row ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DOUBLE_CLICK</CMPNAME>
+     <SCONAME>E_COLUMN</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Column Name</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DOUBLE_CLICK</CMPNAME>
+     <SCONAME>E_COLUMN</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Column Name</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DOUBLE_CLICK</CMPNAME>
+     <SCONAME>E_ROW</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Line ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_DOUBLE_CLICK</CMPNAME>
+     <SCONAME>E_ROW</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Line ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_HOTSPOT_CLICK</CMPNAME>
+     <SCONAME>ES_ROW_NO</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Numeric Row ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_HOTSPOT_CLICK</CMPNAME>
+     <SCONAME>ES_ROW_NO</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Numeric Row ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_HOTSPOT_CLICK</CMPNAME>
+     <SCONAME>E_COLUMN_ID</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Column ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_HOTSPOT_CLICK</CMPNAME>
+     <SCONAME>E_COLUMN_ID</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Column ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_HOTSPOT_CLICK</CMPNAME>
+     <SCONAME>E_ROW_ID</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Row ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_HOTSPOT_CLICK</CMPNAME>
+     <SCONAME>E_ROW_ID</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Row ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF1</CMPNAME>
+     <SCONAME>ER_EVENT_DATA</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Event Data</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF1</CMPNAME>
+     <SCONAME>ER_EVENT_DATA</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Event Data</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF1</CMPNAME>
+     <SCONAME>ES_ROW_NO</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Line ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF1</CMPNAME>
+     <SCONAME>ES_ROW_NO</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Line ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF1</CMPNAME>
+     <SCONAME>E_FIELDNAME</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Field name</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF1</CMPNAME>
+     <SCONAME>E_FIELDNAME</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Field name</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>ER_EVENT_DATA</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Event Data</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>ER_EVENT_DATA</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Event Data</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>ES_ROW_NO</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Line ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>ES_ROW_NO</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Line ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>ET_BAD_CELLS</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Incorrect Cells</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>ET_BAD_CELLS</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Incorrect Cells</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>E_DISPLAY</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Display Only</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>E_DISPLAY</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Display Only</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>E_FIELDNAME</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Field name</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>E_FIELDNAME</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Field name</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>E_FIELDVALUE</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>ALV Control: Cell Content</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>E_FIELDVALUE</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ALV Control: Cell Content</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>IT_FIELD_TAB</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>DD: Field List</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>IT_FIELD_TAB</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>DD: Field List</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>IV_RETFIELD</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>필드 이름</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_ONF4</CMPNAME>
+     <SCONAME>IV_RETFIELD</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Field Name</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_SUBTOTAL_TEXT</CMPNAME>
+     <SCONAME>EP_SUBTOT_LINE</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Subtotal Line</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_SUBTOTAL_TEXT</CMPNAME>
+     <SCONAME>EP_SUBTOT_LINE</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Subtotal Line</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_SUBTOTAL_TEXT</CMPNAME>
+     <SCONAME>ES_SUBTOTTXT_INFO</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Total Text Element Default</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_SUBTOTAL_TEXT</CMPNAME>
+     <SCONAME>ES_SUBTOTTXT_INFO</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Total Text Element Default</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_SUBTOTAL_TEXT</CMPNAME>
+     <SCONAME>E_EVENT_DATA</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Subtotal Text in Data Container</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_SUBTOTAL_TEXT</CMPNAME>
+     <SCONAME>E_EVENT_DATA</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Subtotal Text in Data Container</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_TOOLBAR</CMPNAME>
+     <SCONAME>E_INTERACTIVE</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Interactive Call</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_TOOLBAR</CMPNAME>
+     <SCONAME>E_INTERACTIVE</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Interactive Call</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_TOOLBAR</CMPNAME>
+     <SCONAME>E_OBJECT</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Toolbar Object</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_TOOLBAR</CMPNAME>
+     <SCONAME>E_OBJECT</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Toolbar Object</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_USER_COMMAND</CMPNAME>
+     <SCONAME>E_UCOMM</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>User Command</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EVT_USER_COMMAND</CMPNAME>
+     <SCONAME>E_UCOMM</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>User Command</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EXCLUDE_STD_TOOLBAR</CMPNAME>
+     <SCONAME>CT_EXCLUD_TOOLBAR</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Function Code Table</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_EXCLUDE_STD_TOOLBAR</CMPNAME>
+     <SCONAME>CT_EXCLUD_TOOLBAR</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Function Code Table</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SAPEVENT</CMPNAME>
+     <SCONAME>IT_POSTDATA</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>postdata</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SAPEVENT</CMPNAME>
+     <SCONAME>IT_POSTDATA</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>postdata</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SAPEVENT</CMPNAME>
+     <SCONAME>IT_QUERY_TABLE</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>query table</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SAPEVENT</CMPNAME>
+     <SCONAME>IT_QUERY_TABLE</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>query table</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SAPEVENT</CMPNAME>
+     <SCONAME>IV_ACTION</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>action code</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SAPEVENT</CMPNAME>
+     <SCONAME>IV_ACTION</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>action code</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SAPEVENT</CMPNAME>
+     <SCONAME>IV_FRAME</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>frame name, where sapevent is fired</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SAPEVENT</CMPNAME>
+     <SCONAME>IV_FRAME</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>frame name, where sapevent is fired</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SAPEVENT</CMPNAME>
+     <SCONAME>IV_GETDATA</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>getdata</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SAPEVENT</CMPNAME>
+     <SCONAME>IV_GETDATA</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>getdata</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_DATA_TABLE</CMPNAME>
+     <SCONAME>CT_DATA_TABLE</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>리스트뷰어 제어의 데이터 전송 테이블</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_DATA_TABLE</CMPNAME>
+     <SCONAME>CT_DATA_TABLE</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>리스트뷰어 제어의 데이터 전송 테이블</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_DROP_DOWN</CMPNAME>
+     <SCONAME>ET_DROP_DOWN</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>ALV 제어: 드롭다운 리스트상자</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_DROP_DOWN</CMPNAME>
+     <SCONAME>ET_DROP_DOWN</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ALV 제어: 드롭다운 리스트상자</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_DROP_DOWN</CMPNAME>
+     <SCONAME>ET_DROP_DOWN_ALIAS</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>별칭이 있는 드롭다운 핸들 테이블</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_DROP_DOWN</CMPNAME>
+     <SCONAME>ET_DROP_DOWN_ALIAS</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>별칭이 있는 드롭다운 핸들 테이블</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_F4_FIELDS</CMPNAME>
+     <SCONAME>RT_F4_FIELDS</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>ALV 제어: F4 조정에 대해 등록한 필드테이블</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_F4_FIELDS</CMPNAME>
+     <SCONAME>RT_F4_FIELDS</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ALV 제어: F4 조정에 대해 등록한 필드테이블</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_FCAT</CMPNAME>
+     <SCONAME>CT_FCAT</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>리스트뷰어 제어에 대한 필드 카타로그</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_FCAT</CMPNAME>
+     <SCONAME>CT_FCAT</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Field Catalog for List Viewer Control</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_HEADER_ITEM</CMPNAME>
+     <SCONAME>EV_COL1_RATIO</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>column1 ratio(%)</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_HEADER_ITEM</CMPNAME>
+     <SCONAME>EV_COL1_RATIO</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>column1 ratio(%)</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_HEADER_ITEM</CMPNAME>
+     <SCONAME>EV_COL2_RATIO</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>column2 ratio(%)</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_HEADER_ITEM</CMPNAME>
+     <SCONAME>EV_COL2_RATIO</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>column2 ratio(%)</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_HEADER_ITEM</CMPNAME>
+     <SCONAME>EV_COL3_RATIO</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>column3 ratio(%)</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_HEADER_ITEM</CMPNAME>
+     <SCONAME>EV_COL3_RATIO</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>column3 ratio(%)</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_LAYOUT</CMPNAME>
+     <SCONAME>CS_LAYO</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>ALV 제어: 레이아웃구조</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_LAYOUT</CMPNAME>
+     <SCONAME>CS_LAYO</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ALV Control: Layout Structure</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_LINE_STYLE</CMPNAME>
+     <SCONAME>CT_CELLC</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>ALV 제어: 셀색상지정에 대한 테이블</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_LINE_STYLE</CMPNAME>
+     <SCONAME>CT_CELLC</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ALV 제어: 셀색상지정에 대한 테이블</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_LINE_STYLE</CMPNAME>
+     <SCONAME>CT_CELLS</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>ALV 제어: 셀에 대한 스타일 테이블</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_LINE_STYLE</CMPNAME>
+     <SCONAME>CT_CELLS</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ALV 제어: 셀에 대한 스타일 테이블</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_LINE_STYLE</CMPNAME>
+     <SCONAME>IV_INDEX</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>무효레코드인덱스</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_LINE_STYLE</CMPNAME>
+     <SCONAME>IV_INDEX</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>무효레코드인덱스</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_SORT</CMPNAME>
+     <SCONAME>ET_SORT</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>ALV 제어: 정렬 기준 테이블</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_SORT</CMPNAME>
+     <SCONAME>ET_SORT</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ALV Control: Sort Criteria Table</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_VARIANT</CMPNAME>
+     <SCONAME>CS_VARIANT</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>레이아웃 (외부사용)</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>ON_SET_VARIANT</CMPNAME>
+     <SCONAME>CS_VARIANT</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Layout (External Use)</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_CHANGED_STATUS</CMPNAME>
+     <SCONAME>IV_CHANGED</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>&apos; &apos;:Not changed, &apos;X&apos;:Changed, &apos;S&apos;:Saved(after not changed)</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_CHANGED_STATUS</CMPNAME>
+     <SCONAME>IV_CHANGED</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>&apos; &apos;:Not changed, &apos;X&apos;:Changed, &apos;S&apos;:Saved(after not changed)</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_DISPLAY</CMPNAME>
+     <SCONAME>CRF_BODY</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Abstract Container for GUI Controls</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_DISPLAY</CMPNAME>
+     <SCONAME>CRF_BODY</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Abstract Container for GUI Controls</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_DISPLAY</CMPNAME>
+     <SCONAME>CRF_HEAD</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Abstract Container for GUI Controls</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_DISPLAY</CMPNAME>
+     <SCONAME>CRF_HEAD</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Abstract Container for GUI Controls</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_DISPLAY</CMPNAME>
+     <SCONAME>CRF_MAIN</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Docking Control Container</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_DISPLAY</CMPNAME>
+     <SCONAME>CRF_MAIN</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Docking Control Container</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_FIELDCAT</CMPNAME>
+     <SCONAME>RT_FCAT</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>리스트뷰어 제어에 대한 필드 카타로그</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_FIELDCAT</CMPNAME>
+     <SCONAME>RT_FCAT</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Field Catalog for List Viewer Control</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_HTML_CONTENTS</CMPNAME>
+     <SCONAME>CRF_AREA</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Dynamic Documents: Document Area</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_HTML_CONTENTS</CMPNAME>
+     <SCONAME>CRF_AREA</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Dynamic Documents: Document Area</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_HTML_CONTENTS</CMPNAME>
+     <SCONAME>IV_COL_INDEX</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Index of the invalid record</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_HTML_CONTENTS</CMPNAME>
+     <SCONAME>IV_COL_INDEX</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Index of the invalid record</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_ICON</CMPNAME>
+     <SCONAME>IV_STATUS</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>길이 1의 문자 필드</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_ICON</CMPNAME>
+     <SCONAME>IV_STATUS</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Character field of length 1</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_ICON</CMPNAME>
+     <SCONAME>RV_ICON</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>아이콘이름</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_ICON</CMPNAME>
+     <SCONAME>RV_ICON</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Icon Name</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_LINE_STYLE</CMPNAME>
+     <SCONAME>IT_EDIT_FCAT</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>리스트뷰어 제어에 대한 필드 카타로그</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_LINE_STYLE</CMPNAME>
+     <SCONAME>IT_EDIT_FCAT</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Field Catalog for List Viewer Control</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_LINE_STYLE</CMPNAME>
+     <SCONAME>IV_CASE</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>길이 1의 문자 필드</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_LINE_STYLE</CMPNAME>
+     <SCONAME>IV_CASE</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Character field of length 1</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_LINE_STYLE</CMPNAME>
+     <SCONAME>IV_INDEX</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>무효레코드인덱스</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_LINE_STYLE</CMPNAME>
+     <SCONAME>IV_INDEX</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>무효레코드인덱스</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MAIN_CONTAINER</CMPNAME>
+     <SCONAME>CRF_BODY</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Abstract Container for GUI Controls</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MAIN_CONTAINER</CMPNAME>
+     <SCONAME>CRF_BODY</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Abstract Container for GUI Controls</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MAIN_CONTAINER</CMPNAME>
+     <SCONAME>CRF_HEAD</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Abstract Container for GUI Controls</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MAIN_CONTAINER</CMPNAME>
+     <SCONAME>CRF_HEAD</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Abstract Container for GUI Controls</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MAIN_CONTAINER</CMPNAME>
+     <SCONAME>CRF_MAIN</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Docking Control Container</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MAIN_CONTAINER</CMPNAME>
+     <SCONAME>CRF_MAIN</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Docking Control Container</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MULTI_MESSAGE</CMPNAME>
+     <SCONAME>IRF_CHANGED</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Message Log for Data Entry</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MULTI_MESSAGE</CMPNAME>
+     <SCONAME>IRF_CHANGED</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Message Log for Data Entry</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MULTI_MESSAGE</CMPNAME>
+     <SCONAME>IT_RETURN</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Return table</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MULTI_MESSAGE</CMPNAME>
+     <SCONAME>IT_RETURN</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Return table</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MULTI_MESSAGE</CMPNAME>
+     <SCONAME>IV_CASE</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>&apos;A&apos;:Add, &apos;D&apos;:Delete, &apos;M&apos;:Modify</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MULTI_MESSAGE</CMPNAME>
+     <SCONAME>IV_CASE</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>&apos;A&apos;:Add, &apos;D&apos;:Delete, &apos;M&apos;:Modify</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MULTI_MESSAGE</CMPNAME>
+     <SCONAME>IV_MSG_FNAME</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>필드 이름</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MULTI_MESSAGE</CMPNAME>
+     <SCONAME>IV_MSG_FNAME</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Field Name</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_TOOLBAR_BUTTON</CMPNAME>
+     <SCONAME>CRF_OBJECT</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>ALV Context Menu</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_TOOLBAR_BUTTON</CMPNAME>
+     <SCONAME>CRF_OBJECT</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>ALV Context Menu</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SHOW_MULTI_MESSAGE</CMPNAME>
+     <SCONAME>IT_RETURN</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Return table</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SHOW_MULTI_MESSAGE</CMPNAME>
+     <SCONAME>IT_RETURN</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Return table</DESCRIPT>
+    </SEOSUBCOTX>
+   </DESCRIPTIONS_SUB>
+  </asx:values>
+ </asx:abap>
+</abapGit>

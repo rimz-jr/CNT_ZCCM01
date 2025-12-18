@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZCECA_MESSAGE</ROLLNAME>
+    <DDLANGUAGE>3</DDLANGUAGE>
+    <HEADLEN>09</HEADLEN>
+    <SCRLEN1>09</SCRLEN1>
+    <SCRLEN2>09</SCRLEN2>
+    <SCRLEN3>18</SCRLEN3>
+    <DDTEXT>[FB] IF 결과 메시지</DDTEXT>
+    <REPTEXT>IF 결과 메시지</REPTEXT>
+    <SCRTEXT_S>IF 결과 메시지</SCRTEXT_S>
+    <SCRTEXT_M>IF 결과 메시지</SCRTEXT_M>
+    <SCRTEXT_L>IF 결과 메시지</SCRTEXT_L>
+    <DTELMASTER>3</DTELMASTER>
+    <DATATYPE>CHAR</DATATYPE>
+    <LENG>000220</LENG>
+    <OUTPUTLEN>000220</OUTPUTLEN>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>E</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DDTEXT>[FB] IF Result Message</DDTEXT>
+     <REPTEXT>IF 결과 메시지</REPTEXT>
+     <SCRTEXT_S>IF 결과 메시지</SCRTEXT_S>
+     <SCRTEXT_M>IF 결과 메시지</SCRTEXT_M>
+     <SCRTEXT_L>IF 결과 메시지</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

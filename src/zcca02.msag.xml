@@ -1,0 +1,1607 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZCCA02</ARBGB>
+    <MASTERLANG>3</MASTERLANG>
+    <STEXT>ZCA00 Message Class</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>&amp; &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>&amp; &amp; &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>&amp; &amp; &amp; &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>해당 조건의 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>&amp; 저장을 성공하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>&amp; 저장을 실패하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>&amp;은(는) 필수입력 입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>&amp;을(를) 먼저 입력해야 합니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>행삭제 기능을 사용할 수 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>리스트를 새로 고쳤습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>No data meet selection criteria</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>선택한 파일이 없거나, 업로드 에러 입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>해당 기능을 사용할 행을 먼저 선택하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>014</MSGNR>
+     <TEXT>한 행만 선택 가능합니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>015</MSGNR>
+     <TEXT>이미 저장된 데이터는 삭제할 수 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>016</MSGNR>
+     <TEXT>파일을 성공적으로 생성하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>017</MSGNR>
+     <TEXT>파일을 성공적으로 변경하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>018</MSGNR>
+     <TEXT>파일 변경 도중 오류가 발생하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>019</MSGNR>
+     <TEXT>&amp; 삭제를 성공하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>020</MSGNR>
+     <TEXT>복사기능은 한 행만 선택 가능합니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>021</MSGNR>
+     <TEXT>선택된 행이 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>022</MSGNR>
+     <TEXT>파일을 읽을 수 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>023</MSGNR>
+     <TEXT>&amp; 데이터 생성 도중 오류 발생.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>024</MSGNR>
+     <TEXT>&amp; 데이터 갱신 도중 오류 발생.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>025</MSGNR>
+     <TEXT>&amp; 데이터 삭제 도중 오류 발생.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>026</MSGNR>
+     <TEXT>&amp;하던 도중 오류가 발생하였습니다. 확인 후 다시 실행하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>027</MSGNR>
+     <TEXT>파일선택을 취소하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>028</MSGNR>
+     <TEXT>리스트할 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>029</MSGNR>
+     <TEXT>오류 데이터가 있습니다. 확인 후 다시 실행하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>030</MSGNR>
+     <TEXT>변경된 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>031</MSGNR>
+     <TEXT>송신할 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>032</MSGNR>
+     <TEXT>&amp; &amp;은(는) 다른 사용자 &amp;이(가) 사용중입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>033</MSGNR>
+     <TEXT>&amp; &amp; (등)은 다른 사용자 &amp;이(가) 사용중입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>034</MSGNR>
+     <TEXT>&amp;은(는) 다른 사용자 &amp;이(가) 사용중입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>035</MSGNR>
+     <TEXT>선택을 취소하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>036</MSGNR>
+     <TEXT>첨부파일 저장 중 오류가 발생하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>037</MSGNR>
+     <TEXT>첨부파일 이동 중 오류가 발생하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>038</MSGNR>
+     <TEXT>첨부파일 복사 중 오류가 발생하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>039</MSGNR>
+     <TEXT>&amp;을(를) 취소하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>040</MSGNR>
+     <TEXT>&amp; 결과 리스트를 새로 고쳤습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>041</MSGNR>
+     <TEXT>&amp; &amp;은(는) 존재하지 않습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>042</MSGNR>
+     <TEXT>선택조건 값이 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>043</MSGNR>
+     <TEXT>선택조건 중 &amp;은(는) 필수입력 입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>044</MSGNR>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>045</MSGNR>
+     <TEXT>&amp;에 오류 데이터가 있습니다. 확인 후 다시 실행하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>046</MSGNR>
+     <TEXT>해당기능을 가지고 있지 않은 셀입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>047</MSGNR>
+     <TEXT>종료일이 시작일보다 빠릅니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>048</MSGNR>
+     <TEXT>해당기능을 가지고 있지 않은 필드입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>049</MSGNR>
+     <TEXT>파일을 성공적으로 삭제 처리하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>050</MSGNR>
+     <TEXT>복구할 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>051</MSGNR>
+     <TEXT>해당기능을 가지고 있지 않은 행입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>052</MSGNR>
+     <TEXT>재처리를 실행하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>053</MSGNR>
+     <TEXT>취소 되었습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>054</MSGNR>
+     <TEXT>송신할 전문 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>055</MSGNR>
+     <TEXT>처리할 전문 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>056</MSGNR>
+     <TEXT>취소처리 중 오류가 발생하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>057</MSGNR>
+     <TEXT>송신처리결과 오류입니다. 시스템 관리자에게 문의하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>058</MSGNR>
+     <TEXT>처리할 &amp;이(가) 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>059</MSGNR>
+     <TEXT>현재 사용자 &amp;이(가) &amp; [&amp;] 테이블의 데이터를 변경 중이며, 조회만 가능합니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>060</MSGNR>
+     <TEXT>프린트를 마쳤습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>061</MSGNR>
+     <TEXT>다운로드가 완료되었습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>062</MSGNR>
+     <TEXT>&amp; &amp;은(는) 다른 사용자 &amp;이(가) 사용 중이며, 조회만 가능합니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>063</MSGNR>
+     <TEXT>&amp;을(를) 성공적으로 실행하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>064</MSGNR>
+     <TEXT>&amp; &amp;은(는) 다른 사용자 &amp;이(가) 데이터 수신 중입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>065</MSGNR>
+     <TEXT>실행을 취소하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>066</MSGNR>
+     <TEXT>&amp;을(를) 성공적으로 삭제하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>067</MSGNR>
+     <TEXT>성공적으로 저장하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>068</MSGNR>
+     <TEXT>종료일이 시작일 보다 작습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>069</MSGNR>
+     <TEXT>등록된 첨부파일이 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>070</MSGNR>
+     <TEXT>&amp;이(가) 누락되었습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>071</MSGNR>
+     <TEXT>RFC 목적지를 찾을 수 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>072</MSGNR>
+     <TEXT>&amp;을(를) 성공하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>073</MSGNR>
+     <TEXT>&amp;을(를) 취소하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>074</MSGNR>
+     <TEXT>&amp; 값이 누락되었습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>075</MSGNR>
+     <TEXT>점검할 데이터가 리스트에 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>076</MSGNR>
+     <TEXT>오류 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>077</MSGNR>
+     <TEXT>오류 데이터가 있습니다. 실행상태 및 메세지를 확인하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>078</MSGNR>
+     <TEXT>&amp; 계속하시려면 Enter를 누르세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>079</MSGNR>
+     <TEXT>&amp; 값이 등록되어있지 않습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>080</MSGNR>
+     <TEXT>&amp;을(를) 실행하였습니다. 실행상태 및 메세지를 확인하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>081</MSGNR>
+     <TEXT>&amp; 실행을 취소하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>082</MSGNR>
+     <TEXT>&amp;은(는) 필수 첨부파일입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>083</MSGNR>
+     <TEXT>&amp;이(가) &amp;인 건만 사용할 수 있습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>084</MSGNR>
+     <TEXT>&amp;이(가) &amp;인 건은 사용할 수 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>085</MSGNR>
+     <TEXT>&amp; 실행결과 오류가 발생 하였습니다. 실행상태 및 메세지를 확인하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>086</MSGNR>
+     <TEXT>&amp;이(가) &amp;인 건만 &amp;(으)로 사용할 수 있습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>087</MSGNR>
+     <TEXT>&amp;이(가) &amp;인 건은 &amp;(으)로 사용할 수 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>088</MSGNR>
+     <TEXT>&amp; &amp;을(를) 성공적으로 생성하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>089</MSGNR>
+     <TEXT>&amp;을(를) 성공적으로 생성하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>090</MSGNR>
+     <TEXT>&amp;을(를) 성공적으로 저장하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>091</MSGNR>
+     <TEXT>저장할 &amp; 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>092</MSGNR>
+     <TEXT>선택한 행을 삭제하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>093</MSGNR>
+     <TEXT>&amp; 경우 &amp;은(는) 필수입력 입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>094</MSGNR>
+     <TEXT>&amp;은(는) [&amp;] 전문만 사용 가능합니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>095</MSGNR>
+     <TEXT>생성할 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>096</MSGNR>
+     <TEXT>데이터전송도중오류가발생하였습니다.확인후다시실행하세요</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>097</MSGNR>
+     <TEXT>&amp; 확인 후 다시 실행하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>098</MSGNR>
+     <TEXT>&amp; 시스템 관리자에게 문의하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>099</MSGNR>
+     <TEXT>&amp; 계속하시려면 Enter를 누르세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>100</MSGNR>
+     <TEXT>&amp;은(는) 해당 기능을 사용할 수 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>101</MSGNR>
+     <TEXT>실행일자가 현재일이 아닙니다. 확인 후 다시 실행하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>102</MSGNR>
+     <TEXT>해당 기능을 사용할 수 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>103</MSGNR>
+     <TEXT>사용자 &amp;가(이) &amp; &amp;을(를) 사용 중이기 때문에 진행할 수 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>104</MSGNR>
+     <TEXT>&amp; 사용이 중지 되었습니다. 시스템운영자에게 문의하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>105</MSGNR>
+     <TEXT>사용자 &amp;가(이) 테이블 &amp;를(을) 잠궜습니다. 조회모드만 가능합니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>106</MSGNR>
+     <TEXT>사용자 &amp;가(이) 수입신고서 &amp;를(을) 사용 중이기 때문에 조회만 가능합니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>110</MSGNR>
+     <TEXT>사용자 &amp;가(이) 테이블 &amp;를(을) 잠궜습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>111</MSGNR>
+     <TEXT>사용자 &amp;가(이) &amp; &amp;을(를) 사용 중이기 때문에 조회만 가능합니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>113</MSGNR>
+     <TEXT>성공적으로 변경하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>123</MSGNR>
+     <TEXT>&amp; &amp;에 대한 &amp; 데이터 생성 도중 오류 발생.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>124</MSGNR>
+     <TEXT>&amp; &amp;에 대한 &amp; 데이터 갱신 도중 오류 발생.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>125</MSGNR>
+     <TEXT>&amp; &amp;에 대한 &amp; 데이터 삭제 도중 오류 발생.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>177</MSGNR>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>200</MSGNR>
+     <TEXT>존재하지 않는 &amp; 건입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>201</MSGNR>
+     <TEXT>존재하지 않는 &amp; 입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>202</MSGNR>
+     <TEXT>해당 &amp;은(는) 등록되어 있지 않습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>203</MSGNR>
+     <TEXT>이미 생성된 &amp; 건입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>204</MSGNR>
+     <TEXT>이미 삭제된 &amp; 건입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>205</MSGNR>
+     <TEXT>해당 &amp;에 대한 &amp; 값이 누락되었습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>301</MSGNR>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>404</MSGNR>
+     <TEXT>개발 중입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>405</MSGNR>
+     <TEXT>추후 개발 예정입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>444</MSGNR>
+     <TEXT>사용하지 않는 프로그램 입니다. 시스템 관리자에게 문의하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>797</MSGNR>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>798</MSGNR>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>810</MSGNR>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>850</MSGNR>
+     <TEXT>트랜잭션 &amp;을(를) 사용할 수 있는 권한이 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>897</MSGNR>
+     <TEXT>시스템장애가 발생하였습니다. 시스템 관리자에게 문의하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>898</MSGNR>
+     <TEXT>통신장애가 발생하였습니다. 시스템 관리자에게 문의하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>899</MSGNR>
+     <TEXT>알 수 없는 오류가 발생하였습니다. 시스템 관리자에게 문의하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>910</MSGNR>
+     <TEXT>오류 데이터를 포함하고 있습니다. 상태메세지를 확인한 후 다시 실행하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>911</MSGNR>
+     <TEXT>출력을 취소 하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>913</MSGNR>
+     <TEXT>해당 기능을 사용할 열을 먼저 선택하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>987</MSGNR>
+     <TEXT>조회할 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>988</MSGNR>
+     <TEXT>&amp;에 &amp;이(가) &quot;&amp;&quot;인 &quot;&amp;&quot;값을 찾을 수 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>989</MSGNR>
+     <TEXT>필드매핑구분 &quot;&amp;&quot;의 From 필드명(FR_FNAME) &quot;&amp;&quot;를 찾을 수 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>990</MSGNR>
+     <TEXT>테이블 혹은 구조 &amp;을(를) 찾을 수 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>991</MSGNR>
+     <TEXT>Field symbol &quot;&amp;&quot; has not been assigned yet</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>992</MSGNR>
+     <TEXT>&amp;에 &amp;이(가) &quot;&amp;&quot;인 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>993</MSGNR>
+     <TEXT>처리할 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>994</MSGNR>
+     <TEXT>&amp;에 해당 조건의 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>995</MSGNR>
+     <TEXT>&amp;-&amp;을(를) 찾을 수 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>996</MSGNR>
+     <TEXT>&amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>997</MSGNR>
+     <TEXT>&amp;1&amp;2</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>998</MSGNR>
+     <TEXT>&amp;1&amp;2&amp;3</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <MSGNR>999</MSGNR>
+     <TEXT>&amp;1&amp;2&amp;3&amp;4</TEXT>
+    </T100>
+   </T100>
+   <I18N_LANGS>
+    <LANGU>E</LANGU>
+   </I18N_LANGS>
+   <T100T>
+    <T100T>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZCCA02</ARBGB>
+     <STEXT>ZCA00 Message Class</STEXT>
+    </T100T>
+   </T100T>
+   <T100_TEXTS>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>001</MSGNR>
+     <TEXT>&amp; &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>002</MSGNR>
+     <TEXT>&amp; &amp; &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>003</MSGNR>
+     <TEXT>&amp; &amp; &amp; &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>004</MSGNR>
+     <TEXT>No data meets the criteria.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>005</MSGNR>
+     <TEXT>&amp; saved successfully.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>006</MSGNR>
+     <TEXT>&amp; save failed.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>007</MSGNR>
+     <TEXT>&amp; is required.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>008</MSGNR>
+     <TEXT>Please enter &amp; first.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>009</MSGNR>
+     <TEXT>Row delete function is not available.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>010</MSGNR>
+     <TEXT>List refreshed.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>011</MSGNR>
+     <TEXT>No data meet selection criteria</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>012</MSGNR>
+     <TEXT>선택한 파일이 없거나, 업로드 에러 입니다.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>013</MSGNR>
+     <TEXT>Please select a row to use this function.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>014</MSGNR>
+     <TEXT>Only one row can be selected.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>015</MSGNR>
+     <TEXT>Already saved data cannot be deleted.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>016</MSGNR>
+     <TEXT>File created successfully.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>017</MSGNR>
+     <TEXT>File changed successfully.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>018</MSGNR>
+     <TEXT>Error occurred during file change.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>019</MSGNR>
+     <TEXT>&amp; deleted successfully.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>020</MSGNR>
+     <TEXT>Copy function allows only one row selection.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>021</MSGNR>
+     <TEXT>No row selected.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>022</MSGNR>
+     <TEXT>Cannot read file.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>023</MSGNR>
+     <TEXT>Error creating &amp; data.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>024</MSGNR>
+     <TEXT>Error updating &amp; data.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>025</MSGNR>
+     <TEXT>Error deleting &amp; data.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>026</MSGNR>
+     <TEXT>&amp;하던 도중 오류가 발생하였습니다. 확인 후 다시 실행하세요.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>027</MSGNR>
+     <TEXT>File selection canceled.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>028</MSGNR>
+     <TEXT>No data to list.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>029</MSGNR>
+     <TEXT>오류 데이터가 있습니다. 확인 후 다시 실행하세요.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>030</MSGNR>
+     <TEXT>No data changed.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>031</MSGNR>
+     <TEXT>No data to send.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>032</MSGNR>
+     <TEXT>&amp; &amp; is being used by user &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>033</MSGNR>
+     <TEXT>&amp; &amp; (etc.) is being used by user &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>034</MSGNR>
+     <TEXT>&amp; is being used by user &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>035</MSGNR>
+     <TEXT>Selection canceled.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>036</MSGNR>
+     <TEXT>Error saving attachment.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>037</MSGNR>
+     <TEXT>Error moving attachment.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>038</MSGNR>
+     <TEXT>Error copying attachment.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>039</MSGNR>
+     <TEXT>Canceled &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>040</MSGNR>
+     <TEXT>Refreshed &amp; result list.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>041</MSGNR>
+     <TEXT>&amp; &amp; does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>042</MSGNR>
+     <TEXT>No selection criteria values.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>043</MSGNR>
+     <TEXT>Selection criteria &amp; is required.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>045</MSGNR>
+     <TEXT>&amp;에 오류 데이터가 있습니다. 확인 후 다시 실행하세요.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>046</MSGNR>
+     <TEXT>This cell does not have that function.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>047</MSGNR>
+     <TEXT>End date is earlier than start date.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>048</MSGNR>
+     <TEXT>This field does not have that function.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>049</MSGNR>
+     <TEXT>File successfully deleted.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>050</MSGNR>
+     <TEXT>No data to recover.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>051</MSGNR>
+     <TEXT>This row does not have that function.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>052</MSGNR>
+     <TEXT>Reprocessing executed.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>053</MSGNR>
+     <TEXT>Canceled.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>054</MSGNR>
+     <TEXT>No message data to send.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>055</MSGNR>
+     <TEXT>No message data to process.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>056</MSGNR>
+     <TEXT>Error occurred during cancellation.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>057</MSGNR>
+     <TEXT>송신처리결과 오류입니다. 시스템 관리자에게 문의하세요.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>058</MSGNR>
+     <TEXT>There is no &amp; to process.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>059</MSGNR>
+     <TEXT>현재 사용자 &amp;이(가) &amp; [&amp;] 테이블의 데이터를 변경 중이며, 조회만 가능합니다.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>060</MSGNR>
+     <TEXT>Printing completed.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>061</MSGNR>
+     <TEXT>Download completed.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>062</MSGNR>
+     <TEXT>&amp; &amp;은(는) 다른 사용자 &amp;이(가) 사용 중이며, 조회만 가능합니다.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>063</MSGNR>
+     <TEXT>Successfully executed &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>064</MSGNR>
+     <TEXT>User &amp; is receiving data for &amp; &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>065</MSGNR>
+     <TEXT>Execution canceled.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>066</MSGNR>
+     <TEXT>Successfully deleted &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>067</MSGNR>
+     <TEXT>Successfully saved.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>068</MSGNR>
+     <TEXT>End date is earlier than start date.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>069</MSGNR>
+     <TEXT>No registered attachments.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>070</MSGNR>
+     <TEXT>&amp; is missing.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>071</MSGNR>
+     <TEXT>RFC destination not found.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>072</MSGNR>
+     <TEXT>&amp; succeeded.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>073</MSGNR>
+     <TEXT>Canceled &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>074</MSGNR>
+     <TEXT>&amp; value is missing.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>075</MSGNR>
+     <TEXT>No data in list to check.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>076</MSGNR>
+     <TEXT>No error data.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>077</MSGNR>
+     <TEXT>오류 데이터가 있습니다. 실행상태 및 메세지를 확인하세요.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>078</MSGNR>
+     <TEXT>Press Enter to continue with &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>079</MSGNR>
+     <TEXT>&amp; value is not registered.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>080</MSGNR>
+     <TEXT>&amp;을(를) 실행하였습니다. 실행상태 및 메세지를 확인하세요.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>081</MSGNR>
+     <TEXT>Canceled execution of &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>082</MSGNR>
+     <TEXT>&amp; is a required attachment.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>083</MSGNR>
+     <TEXT>Only items where &amp; is &amp; can be used.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>084</MSGNR>
+     <TEXT>Items where &amp; is &amp; cannot be used.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>085</MSGNR>
+     <TEXT>&amp; 실행결과 오류가 발생 하였습니다. 실행상태 및 메세지를 확인하세요.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>086</MSGNR>
+     <TEXT>Only items where &amp; is &amp; can be used as &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>087</MSGNR>
+     <TEXT>Items where &amp; is &amp; cannot be used as &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>088</MSGNR>
+     <TEXT>Successfully created &amp; &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>089</MSGNR>
+     <TEXT>Successfully created &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>090</MSGNR>
+     <TEXT>Successfully saved &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>091</MSGNR>
+     <TEXT>No &amp; data to save.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>092</MSGNR>
+     <TEXT>Deleted selected row.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>093</MSGNR>
+     <TEXT>In case of &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>094</MSGNR>
+     <TEXT>&amp; can only use [&amp;] message.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>095</MSGNR>
+     <TEXT>No data to create.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>096</MSGNR>
+     <TEXT>Error occurred during data transmission. Check and try again.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>097</MSGNR>
+     <TEXT>Check &amp; and try again.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>098</MSGNR>
+     <TEXT>Contact system administrator for &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>099</MSGNR>
+     <TEXT>Press Enter to continue with &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>100</MSGNR>
+     <TEXT>&amp; cannot use this function.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>101</MSGNR>
+     <TEXT>실행일자가 현재일이 아닙니다. 확인 후 다시 실행하세요.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>102</MSGNR>
+     <TEXT>Function not available.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>103</MSGNR>
+     <TEXT>Cannot proceed because user &amp; is using &amp; &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>104</MSGNR>
+     <TEXT>&amp; 사용이 중지 되었습니다. 시스템운영자에게 문의하세요.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>105</MSGNR>
+     <TEXT>사용자 &amp;가(이) 테이블 &amp;를(을) 잠궜습니다. 조회모드만 가능합니다.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>106</MSGNR>
+     <TEXT>User &amp; is using import declaration &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>110</MSGNR>
+     <TEXT>User &amp; locked table &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>111</MSGNR>
+     <TEXT>User &amp; is using &amp; &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>113</MSGNR>
+     <TEXT>Successfully changed.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>123</MSGNR>
+     <TEXT>Error creating &amp; data for &amp; &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>124</MSGNR>
+     <TEXT>Error updating &amp; data for &amp; &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>125</MSGNR>
+     <TEXT>Error deleting &amp; data for &amp; &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>200</MSGNR>
+     <TEXT>Non-existent &amp; record.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>201</MSGNR>
+     <TEXT>Non-existent &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>202</MSGNR>
+     <TEXT>&amp; is not registered.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>203</MSGNR>
+     <TEXT>Already created &amp; record.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>204</MSGNR>
+     <TEXT>Already deleted &amp; record.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>205</MSGNR>
+     <TEXT>&amp; value for &amp; is missing.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>404</MSGNR>
+     <TEXT>Under development.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>405</MSGNR>
+     <TEXT>To be developed later.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>444</MSGNR>
+     <TEXT>사용하지 않는 프로그램 입니다. 시스템 관리자에게 문의하세요.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>850</MSGNR>
+     <TEXT>No authorization to use transaction &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>897</MSGNR>
+     <TEXT>시스템장애가 발생하였습니다. 시스템 관리자에게 문의하세요.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>898</MSGNR>
+     <TEXT>통신장애가 발생하였습니다. 시스템 관리자에게 문의하세요.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>899</MSGNR>
+     <TEXT>알 수 없는 오류가 발생하였습니다. 시스템 관리자에게 문의하세요.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>910</MSGNR>
+     <TEXT>오류 데이터를 포함하고 있습니다. 상태메세지를 확인한 후 다시 실행하세요.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>911</MSGNR>
+     <TEXT>Print canceled.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>913</MSGNR>
+     <TEXT>Please select a column to use this function.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>987</MSGNR>
+     <TEXT>No data to display.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>988</MSGNR>
+     <TEXT>&amp;에 &amp;이(가) &quot;&amp;&quot;인 &quot;&amp;&quot;값을 찾을 수 없습니다.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>989</MSGNR>
+     <TEXT>필드매핑구분 &quot;&amp;&quot;의 From 필드명(FR_FNAME) &quot;&amp;&quot;를 찾을 수 없습니다.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>990</MSGNR>
+     <TEXT>Table or structure &amp; not found.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>991</MSGNR>
+     <TEXT>Field symbol &quot;&amp;&quot; has not been assigned yet</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>992</MSGNR>
+     <TEXT>&amp;에 &amp;이(가) &quot;&amp;&quot;인 데이터가 없습니다.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>993</MSGNR>
+     <TEXT>No data to process.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>994</MSGNR>
+     <TEXT>No data meeting criteria in &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>995</MSGNR>
+     <TEXT>Cannot find &amp;-&amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>996</MSGNR>
+     <TEXT>&amp;1</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>997</MSGNR>
+     <TEXT>&amp;1&amp;2</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>998</MSGNR>
+     <TEXT>&amp;1&amp;2&amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>999</MSGNR>
+     <TEXT>&amp;1&amp;2&amp;3&amp;4</TEXT>
+    </item>
+   </T100_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

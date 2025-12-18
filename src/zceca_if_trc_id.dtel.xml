@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZCECA_IF_TRC_ID</ROLLNAME>
+    <DDLANGUAGE>3</DDLANGUAGE>
+    <HEADLEN>15</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>15</SCRLEN3>
+    <DDTEXT>I/F Tracking ID</DDTEXT>
+    <REPTEXT>I/F Tracking ID</REPTEXT>
+    <SCRTEXT_S>I/F Tracki</SCRTEXT_S>
+    <SCRTEXT_M>I/F Tracking ID</SCRTEXT_M>
+    <SCRTEXT_L>I/F Tracking ID</SCRTEXT_L>
+    <DTELMASTER>3</DTELMASTER>
+    <DATATYPE>CHAR</DATATYPE>
+    <LENG>000036</LENG>
+    <OUTPUTLEN>000036</OUTPUTLEN>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>E</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>E</DDLANGUAGE>
+     <DDTEXT>I/F Tracking ID</DDTEXT>
+     <REPTEXT>I/F Tracking ID</REPTEXT>
+     <SCRTEXT_S>I/F Tracki</SCRTEXT_S>
+     <SCRTEXT_M>I/F Tracking ID</SCRTEXT_M>
+     <SCRTEXT_L>I/F Tracking ID</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

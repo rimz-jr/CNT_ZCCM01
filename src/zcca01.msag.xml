@@ -1,0 +1,664 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZCCA01</ARBGB>
+    <MASTERLANG>3</MASTERLANG>
+    <STEXT>ZCA01 MessageClass</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp; &amp; &amp; &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>&amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>&amp; &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>&amp; &amp; &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>전자서명 실패로 저장을 완료할 수 없습니다</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>사용자마스터에 권한오브젝트(&amp;)가 없습니다. 필드: &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>&amp; ( &amp; )에 대한 권한이 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>USER ID가 유효하지 않습니다</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>USER ID의 유형(&apos;A&apos;,&apos;B&apos;만 허용)을 확인하십시오.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>성공적으로 조회하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>해당 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>성공적으로 저장하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>저장에 실패하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>014</MSGNR>
+     <TEXT>성공적으로 삭제하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>015</MSGNR>
+     <TEXT>삭제에 실패하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>016</MSGNR>
+     <TEXT>&amp;건을 저장하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>017</MSGNR>
+     <TEXT>저장할 데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>018</MSGNR>
+     <TEXT>&amp;1건 저장성공, &amp;2건 저장실패 하였습니다.,</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>020</MSGNR>
+     <TEXT>Error Fieldcatalog merge!!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>021</MSGNR>
+     <TEXT>선택된 Row가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>022</MSGNR>
+     <TEXT>한 Row만 선택 하십시오.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>023</MSGNR>
+     <TEXT>중복된 KEY값이 존재합니다. &amp; &amp; &amp; &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>024</MSGNR>
+     <TEXT>&amp; 필드의 하한선 값이 상한선 값보다 큽니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>025</MSGNR>
+     <TEXT>&amp; 필드의 하한선 값을 입력하십시오.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>026</MSGNR>
+     <TEXT>&amp; 필드의 Sign 값 오류입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>027</MSGNR>
+     <TEXT>&amp; 필드의 Option 값 오류입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>028</MSGNR>
+     <TEXT>&amp; 필드의 하한값과 상한값이 상이합니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>029</MSGNR>
+     <TEXT>&amp; 필드의 값이 잘못되었습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>030</MSGNR>
+     <TEXT>Upload File이 선택되지 않았습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>031</MSGNR>
+     <TEXT>알 수 없는 에러 발생!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>032</MSGNR>
+     <TEXT>&amp; 필드는 필수입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>033</MSGNR>
+     <TEXT>&amp; 필드값이 유효하지 않습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>034</MSGNR>
+     <TEXT>I/F 삭제를 진행할 마스터데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>035</MSGNR>
+     <TEXT>I/F(&amp;1)에 대해서 TABLE(&amp;2)의 데이터를 &amp;3건삭제하였습니다.(&amp;4일 이전데이터)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>036</MSGNR>
+     <TEXT>Upload된 데이터가 존재하지 않습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>037</MSGNR>
+     <TEXT>Upload 포멧이 상이하거나 유효하지 않은 값이 존재합니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>038</MSGNR>
+     <TEXT>링크된 재처리 프로그램이 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>039</MSGNR>
+     <TEXT>&amp; &amp; &amp; &amp; DB 연결 실패...</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>040</MSGNR>
+     <TEXT>&amp;에 성공하였습니다.( &amp; 건 )</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>041</MSGNR>
+     <TEXT>GW SAPDOC이 존재하지 않습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>042</MSGNR>
+     <TEXT>알림 요청을 전송하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>043</MSGNR>
+     <TEXT>권한 체크가 유효하지 않은 모듈입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>044</MSGNR>
+     <TEXT>&amp; 건의 데이터가 추출되었습니다</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>050</MSGNR>
+     <TEXT>SMART-FORM실행시오류발생!(FORMATTING_ERROR)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>051</MSGNR>
+     <TEXT>SMART-FORM실행시 오류발생!(INTERNAL_ERROR)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>052</MSGNR>
+     <TEXT>SMART-FORM실행시 오류발생!(SEND_ERROR)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>053</MSGNR>
+     <TEXT>인쇄를 취소하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>054</MSGNR>
+     <TEXT>SMART-FORM 실행시 오류발생!(OTHERS)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>055</MSGNR>
+     <TEXT>SSF_FUNCTION_MODULE_NAME 실행시 오류발생!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>060</MSGNR>
+     <TEXT>파일명은 필수입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>061</MSGNR>
+     <TEXT>입력한 파일이 존재하지 않습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>062</MSGNR>
+     <TEXT>동일한 파일이 존재하며 삭제 실패했습니다</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>063</MSGNR>
+     <TEXT>파일 전송을 실패했습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>064</MSGNR>
+     <TEXT>데이터 추출 중 에러가 발생했습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>065</MSGNR>
+     <TEXT>Upload 데이터 추출 중 Overflow가 발생하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>066</MSGNR>
+     <TEXT>숫자 포맷 데이터에 문자가 존재하여 에러가 발생하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>121</MSGNR>
+     <TEXT>파일 경로 및 이름이 너무 깁니다. 짧은 파일 경로를 지정하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <MSGNR>122</MSGNR>
+     <TEXT>파일 변환에 실패했습니다.</TEXT>
+    </T100>
+   </T100>
+   <I18N_LANGS>
+    <LANGU>E</LANGU>
+   </I18N_LANGS>
+   <T100T>
+    <T100T>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZCCA01</ARBGB>
+     <STEXT>ZCA01 MessageClass</STEXT>
+    </T100T>
+   </T100T>
+   <T100_TEXTS>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp; &amp; &amp; &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>001</MSGNR>
+     <TEXT>&amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>002</MSGNR>
+     <TEXT>&amp; &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>003</MSGNR>
+     <TEXT>&amp; &amp; &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>004</MSGNR>
+     <TEXT>Cannot complete save due to digital signature failure.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>006</MSGNR>
+     <TEXT>사용자마스터에 권한오브젝트(&amp;)가 없습니다. 필드: &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>007</MSGNR>
+     <TEXT>No authorization for &amp; ( &amp; ).</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>008</MSGNR>
+     <TEXT>USER ID is invalid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>009</MSGNR>
+     <TEXT>USER ID의 유형(&apos;A&apos;,&apos;B&apos;만 허용)을 확인하십시오.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>010</MSGNR>
+     <TEXT>Successfully displayed.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>011</MSGNR>
+     <TEXT>No data found.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>012</MSGNR>
+     <TEXT>Successfully saved.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>013</MSGNR>
+     <TEXT>Failed to save.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>014</MSGNR>
+     <TEXT>Successfully deleted.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>015</MSGNR>
+     <TEXT>Failed to delete.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>016</MSGNR>
+     <TEXT>Saved &amp; records.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>017</MSGNR>
+     <TEXT>No data to save.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>018</MSGNR>
+     <TEXT>&amp;1건 저장성공, &amp;2건 저장실패 하였습니다.,</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>020</MSGNR>
+     <TEXT>Error Fieldcatalog merge!!</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>021</MSGNR>
+     <TEXT>No row selected.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>022</MSGNR>
+     <TEXT>Please select only one row.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>023</MSGNR>
+     <TEXT>중복된 KEY값이 존재합니다. &amp; &amp; &amp; &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>024</MSGNR>
+     <TEXT>Lower limit of field &amp; is greater than upper limit.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>025</MSGNR>
+     <TEXT>Please enter lower limit for field &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>026</MSGNR>
+     <TEXT>Sign value error for field &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>027</MSGNR>
+     <TEXT>Option value error for field &amp;.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>028</MSGNR>
+     <TEXT>Lower and upper limit values for field &amp; are different.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>029</MSGNR>
+     <TEXT>Value for field &amp; is invalid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>030</MSGNR>
+     <TEXT>Upload File is not selected.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>031</MSGNR>
+     <TEXT>Unknown error occurred!</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>032</MSGNR>
+     <TEXT>Field &amp; is required.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>033</MSGNR>
+     <TEXT>Value of field &amp; is invalid.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>034</MSGNR>
+     <TEXT>No master data for I/F deletion.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>035</MSGNR>
+     <TEXT>I/F(&amp;1)에 대해서 TABLE(&amp;2)의 데이터를 &amp;3건삭제하였습니다.(&amp;4일 이전데이터)</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>036</MSGNR>
+     <TEXT>No uploaded data exists.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>037</MSGNR>
+     <TEXT>Upload format is different or invalid values exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>038</MSGNR>
+     <TEXT>No linked reprocessing program.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>039</MSGNR>
+     <TEXT>&amp; &amp; &amp; &amp; DB connection failed...</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>040</MSGNR>
+     <TEXT>&amp; succeeded. ( &amp; records )</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>041</MSGNR>
+     <TEXT>GW SAPDOC does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>042</MSGNR>
+     <TEXT>Notification request sent.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>043</MSGNR>
+     <TEXT>Authorization check is invalid for this module.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>044</MSGNR>
+     <TEXT>&amp; records extracted.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>050</MSGNR>
+     <TEXT>Error executing SMART-FORM! (FORMATTING_ERROR)</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>051</MSGNR>
+     <TEXT>Error executing SMART-FORM! (INTERNAL_ERROR)</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>052</MSGNR>
+     <TEXT>Error executing SMART-FORM! (SEND_ERROR)</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>053</MSGNR>
+     <TEXT>Print canceled.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>054</MSGNR>
+     <TEXT>Error executing SMART-FORM! (OTHERS)</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>055</MSGNR>
+     <TEXT>Error executing SSF_FUNCTION_MODULE_NAME!</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>060</MSGNR>
+     <TEXT>Filename is required.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>061</MSGNR>
+     <TEXT>Entered file does not exist.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>062</MSGNR>
+     <TEXT>Duplicate file exists and deletion failed.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>063</MSGNR>
+     <TEXT>File transfer failed.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>064</MSGNR>
+     <TEXT>Error occurred during data extraction.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>065</MSGNR>
+     <TEXT>Overflow occurred during Upload data extraction.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>066</MSGNR>
+     <TEXT>Error: Characters found in numeric format data.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>121</MSGNR>
+     <TEXT>파일 경로 및 이름이 너무 깁니다. 짧은 파일 경로를 지정하세요.</TEXT>
+    </item>
+    <item>
+     <SPRSL>E</SPRSL>
+     <MSGNR>122</MSGNR>
+     <TEXT>File conversion failed.</TEXT>
+    </item>
+   </T100_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

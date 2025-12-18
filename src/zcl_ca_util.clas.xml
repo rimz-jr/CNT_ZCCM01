@@ -1,0 +1,161 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_CLAS" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <VSEOCLASS>
+    <CLSNAME>ZCL_CA_UTIL</CLSNAME>
+    <LANGU>3</LANGU>
+    <DESCRIPT>[CA] Dev. utility Class</DESCRIPT>
+    <STATE>1</STATE>
+    <CLSCCINCL>X</CLSCCINCL>
+    <FIXPT>X</FIXPT>
+    <UNICODE>X</UNICODE>
+   </VSEOCLASS>
+   <TPOOL>
+    <item>
+     <ID>I</ID>
+     <KEY>M01</KEY>
+     <ENTRY>당신은 이 프로그램을 실행할 권한이 없습니다.</ENTRY>
+     <LENGTH>50</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>M02</KEY>
+     <ENTRY>허가 받지 않은 실행/조회를 엄격히 금지하며, 위반시 당신에게 인사상 불이익이 발생할 수 있습니다.</ENTRY>
+     <LENGTH>110</LENGTH>
+    </item>
+   </TPOOL>
+   <I18N_TPOOL>
+    <item>
+     <LANGUAGE>E</LANGUAGE>
+     <TEXTPOOL>
+      <item>
+       <ID>I</ID>
+       <KEY>M02</KEY>
+       <ENTRY>허가 받지 않은 실행/조회를 엄격히 금지하며, 위반시 당신에게 인사상 불이익이 발생할 수 있습니다.</ENTRY>
+       <LENGTH>110</LENGTH>
+      </item>
+     </TEXTPOOL>
+    </item>
+   </I18N_TPOOL>
+   <DESCRIPTIONS>
+    <SEOCOMPOTX>
+     <CMPNAME>AV_PERCENT</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>4바이트 부호 있는 정수</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>AV_PERCENT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>4-byte Signed Integer</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_EACC_CODE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>eacc_api call</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_EACC_CODE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>eacc_api call</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>TT_CACD_MASTER</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[CA] 공통코드 관리 - Master</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>TT_CACD_MASTER</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[CA] Common Code Management - Master</DESCRIPT>
+    </SEOCOMPOTX>
+   </DESCRIPTIONS>
+   <DESCRIPTIONS_SUB>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_CA_CODE_VALUE</CMPNAME>
+     <SCONAME>ET_MASTER</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[CA] 공통코드 관리 - Master</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_CA_CODE_VALUE</CMPNAME>
+     <SCONAME>ET_MASTER</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[CA] Common Code Management - Master</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_CA_CODE_VALUE</CMPNAME>
+     <SCONAME>IV_CD_CLASS</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>분류 코드 (Module + 4자리(Seq))</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_CA_CODE_VALUE</CMPNAME>
+     <SCONAME>IV_CD_CLASS</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Classification Code (Module + 4 digits (Seq))</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_CA_CODE_VALUE</CMPNAME>
+     <SCONAME>IV_CD_CODE</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>공통코드</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_CA_CODE_VALUE</CMPNAME>
+     <SCONAME>IV_CD_CODE</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Common Code</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_CA_CODE_VALUE</CMPNAME>
+     <SCONAME>RS_MASTER</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Common code master view</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_CA_CODE_VALUE</CMPNAME>
+     <SCONAME>RS_MASTER</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Common code master view</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_EACC_CODE</CMPNAME>
+     <SCONAME>E_BIZNO</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>bizno</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_EACC_CODE</CMPNAME>
+     <SCONAME>E_BIZNO</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>bizno</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_EACC_CODE</CMPNAME>
+     <SCONAME>E_CHANNEL</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>채널</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_EACC_CODE</CMPNAME>
+     <SCONAME>E_CHANNEL</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Channel</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_EACC_CODE</CMPNAME>
+     <SCONAME>I_BUKRS</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>회사 코드</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>GET_EACC_CODE</CMPNAME>
+     <SCONAME>I_BUKRS</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Company Code</DESCRIPT>
+    </SEOSUBCOTX>
+   </DESCRIPTIONS_SUB>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,320 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_CLAS" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <VSEOCLASS>
+    <CLSNAME>ZCL_CA_IF_LOG</CLSNAME>
+    <LANGU>3</LANGU>
+    <DESCRIPT>[CA] I/F Log</DESCRIPT>
+    <STATE>1</STATE>
+    <CLSCCINCL>X</CLSCCINCL>
+    <FIXPT>X</FIXPT>
+    <UNICODE>X</UNICODE>
+    <MSG_ID>ZCCA01</MSG_ID>
+   </VSEOCLASS>
+   <TPOOL>
+    <item>
+     <ID>I</ID>
+     <KEY>M01</KEY>
+     <ENTRY>유효한 RFC가 아닙니다.</ENTRY>
+     <LENGTH>24</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>M02</KEY>
+     <ENTRY>해당 함수의 소스가 존재하지 않습니다.</ENTRY>
+     <LENGTH>42</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>M03</KEY>
+     <ENTRY>해당 함수에 RFC로그 로직이 존재하지 않습니다.</ENTRY>
+     <LENGTH>54</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>M04</KEY>
+     <ENTRY>RFC로그 로직은 함수 소스 첫 수행 위치에 존재해야 합니다.</ENTRY>
+     <LENGTH>68</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>M05</KEY>
+     <ENTRY>로그 로직이 주석 처리되어 있습니다.</ENTRY>
+     <LENGTH>40</LENGTH>
+    </item>
+    <item>
+     <ID>I</ID>
+     <KEY>M06</KEY>
+     <ENTRY>RFC 파라메터(&amp;)가 누락되었습니다.</ENTRY>
+     <LENGTH>42</LENGTH>
+    </item>
+   </TPOOL>
+   <I18N_TPOOL>
+    <item>
+     <LANGUAGE>E</LANGUAGE>
+     <TEXTPOOL>
+      <item>
+       <ID>I</ID>
+       <KEY>M01</KEY>
+       <ENTRY>Invalid RFC.</ENTRY>
+       <LENGTH>24</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>M03</KEY>
+       <ENTRY>RFC log logic does not exist in the function.</ENTRY>
+       <LENGTH>54</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>M04</KEY>
+       <ENTRY>RFC log logic must be at the beginning of the function source.</ENTRY>
+       <LENGTH>68</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>M05</KEY>
+       <ENTRY>Log logic is commented out.</ENTRY>
+       <LENGTH>40</LENGTH>
+      </item>
+      <item>
+       <ID>I</ID>
+       <KEY>M06</KEY>
+       <ENTRY>RFC parameter (&amp;) is missing.</ENTRY>
+       <LENGTH>42</LENGTH>
+      </item>
+     </TEXTPOOL>
+    </item>
+   </I18N_TPOOL>
+   <DESCRIPTIONS>
+    <SEOCOMPOTX>
+     <CMPNAME>CATCH_RFC_NAME</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>RFC 이름 가져오기</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CATCH_RFC_NAME</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Get RFC Name</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CHECK_RFC_SOURCE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT> RFC 로그 로직 체크</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CHECK_RFC_SOURCE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Check RFC Log Logic</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CONV_PRAM_TO_JSON</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>파라메터값 JSON으로 변환</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>CONV_PRAM_TO_JSON</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Convert parameter value to JSON</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>DELETE_EXPIRED_LOG</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>Description: 인터페이스 로그 정보 삭제</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>DELETE_EXPIRED_LOG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Description: 인터페이스 로그 정보 삭제</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FREE</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>오브젝트 초기화</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FREE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Initialize Object</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_INTERNAL_LOG</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>내부 로그정보 추출</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_INTERNAL_LOG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Extract Internal Log Information</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_RFC_ATTR</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>RFC 속성</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_RFC_ATTR</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>RFC Attributes</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_RFC_PARAM_LIST</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>RFC 파라메터 리스트</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_RFC_PARAM_LIST</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>RFC Parameter List</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_TRC_ID</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>트래킹 아이디 생성</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>GET_TRC_ID</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Create Tracking ID</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>INITIALIZE_LOG</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>로그 초기 세팅</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>INITIALIZE_LOG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Log Initial Setting</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>INSERT_IF_LOG</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>로그 저장</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>INSERT_IF_LOG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Save Log</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>INTERNAL_CALL</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>RFC 내부 호출 -  INTERNAL_CALL 소스수정 필요</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>INTERNAL_CALL</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>RFC 내부 호출 -  INTERNAL_CALL 소스수정 필요</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>RECEIVE_BUS_STATUS</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>사업자등록번호 상태정보 수신</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>RECEIVE_BUS_STATUS</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Receive Business Registration Number Status Info</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>REQUEST_SAP_TO_API</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>sap --&gt; api</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>REQUEST_SAP_TO_API</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>sap --&gt; api</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>RE_PROCESS</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>I/F 로그 RFC 펑션 재처리</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>RE_PROCESS</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Reprocess I/F Log RFC Function</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SAVE_LOG</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>로그저장</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SAVE_LOG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Save Log</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SEND_ACCTHOLDER_REQUEST</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>예금주 정보 요청 및 수신_chnage</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SEND_ACCTHOLDER_REQUEST</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Request and Receive Account Holder Info_change</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SEND_ACCTHOLDER_REQUEST_ORI</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>예금주 정보 요청 및 수신</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SEND_ACCTHOLDER_REQUEST_ORI</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Request and Receive Account Holder Info</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SEND_ACCTHOLDER_REQUEST_R</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>예금주 정보 요청 및 수신 HTTP Client by destination</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SEND_ACCTHOLDER_REQUEST_R</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>예금주 정보 요청 및 수신 HTTP Client by destination</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_IF_LOG</CMPNAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>[LOG-START]I/F 로그 수행</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SET_IF_LOG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>[LOG-START] Execute I/F Log</DESCRIPT>
+    </SEOCOMPOTX>
+   </DESCRIPTIONS>
+   <DESCRIPTIONS_SUB>
+    <SEOSUBCOTX>
+     <CMPNAME>DELETE_EXPIRED_LOG</CMPNAME>
+     <SCONAME>IV_IFID</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>I/F ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>DELETE_EXPIRED_LOG</CMPNAME>
+     <SCONAME>IV_IFID</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>I/F ID</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>DELETE_EXPIRED_LOG</CMPNAME>
+     <SCONAME>IV_REF_DATE</SCONAME>
+     <LANGU>3</LANGU>
+     <DESCRIPT>DATS 유형 필드</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>DELETE_EXPIRED_LOG</CMPNAME>
+     <SCONAME>IV_REF_DATE</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>DATS Type Field</DESCRIPT>
+    </SEOSUBCOTX>
+   </DESCRIPTIONS_SUB>
+  </asx:values>
+ </asx:abap>
+</abapGit>
